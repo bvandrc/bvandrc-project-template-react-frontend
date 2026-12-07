@@ -172,6 +172,9 @@ importers:
       clsx:
         specifier: ^2
         version: 2.1.1
+      cva:
+        specifier: ^1.0.0-beta
+        version: 1.0.0-beta.12(typescript@7.0.2)
       es-toolkit:
         specifier: ^1
         version: 1.53.2
@@ -198,7 +201,7 @@ importers:
         specifier: ^4
         version: 4.14.0(playwright-core@1.65.0)
       '@biomejs/biome':
-        specifier: ^2.6.7
+        specifier: ^2
         version: 2.6.7
       '@playwright/test':
         specifier: ^1
@@ -1471,6 +1474,14 @@ packages:
 
   csstype@3.2.3:
     resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
+
+  cva@1.0.0-beta.12:
+    resolution: {integrity: sha512-Xn85p3Jyr4oVh5t69/9uOyKlEazrYdolpXXPB1bpr5apy1MS76lde5ET/WLRk3TZNldsXnj/e4Dpyh1NXFSgUg==}
+    peerDependencies:
+      typescript: '>= 6.0.0'
+    peerDependenciesMeta:
+      typescript:
+        optional: true
 
   debug@4.4.3:
     resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}
@@ -3005,6 +3016,12 @@ snapshots:
   csp_evaluator@1.1.8: {}
 
   csstype@3.2.3: {}
+
+  cva@1.0.0-beta.12(typescript@7.0.2):
+    dependencies:
+      clsx: 2.1.1
+    optionalDependencies:
+      typescript: 7.0.2
 
   debug@4.4.3(supports-color@10.2.2):
     dependencies:

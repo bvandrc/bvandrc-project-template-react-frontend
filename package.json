@@ -48,6 +48,7 @@
   "dependencies": {
     "@bvandrc/react-toolkit": "^2",
     "clsx": "^2",
+    "cva": "^1.0.0-beta",
     "es-toolkit": "^1",
     "react": "^19",
     "react-dom": "^19",
@@ -58,7 +59,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4",
-    "@biomejs/biome": "^2.6.7",
+    "@biomejs/biome": "^2",
     "@playwright/test": "^1",
     "@tailwindcss/vite": "^4",
     "@testing-library/react": "^16",
