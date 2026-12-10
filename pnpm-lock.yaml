@@ -169,12 +169,12 @@ importers:
       '@bvandrc/react-toolkit':
         specifier: ^2
         version: 2.6.2(@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(vitest@5.1.0(@opentelemetry/api@1.10.0)(@types/node@24.19.2)(happy-dom@21.0.4)(vite@8.3.7(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)))
+      class-variance-authority:
+        specifier: ^0.7
+        version: 0.7.1
       clsx:
         specifier: ^2
         version: 2.1.1
-      cva:
-        specifier: ^1.0.0-beta
-        version: 1.0.0-beta.12(typescript@7.0.2)
       es-toolkit:
         specifier: ^1
         version: 1.53.2
@@ -1453,6 +1453,9 @@ packages:
     peerDependencies:
       devtools-protocol: '*'
 
+  class-variance-authority@0.7.1:
+    resolution: {integrity: sha512-Ka+9Trutv7G8M6WT6SeiRWz792K5qEqIGEGzXKhAE6xOWAY6pPH8U+9IY3oCMv6kqTmLsv7Xh/2w2RigkePMsg==}
+
   cliui@9.0.1:
     resolution: {integrity: sha512-k7ndgKhwoQveBL+/1tqGJYNz097I7WOvwbmmU2AR5+magtbjPWQTS1C5vzGkBC8Ym8UWRzfKUzUUqFLypY4Q+w==}
     engines: {node: '>=20'}
@@ -1474,14 +1477,6 @@ packages:
 
   csstype@3.2.3:
     resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
-
-  cva@1.0.0-beta.12:
-    resolution: {integrity: sha512-Xn85p3Jyr4oVh5t69/9uOyKlEazrYdolpXXPB1bpr5apy1MS76lde5ET/WLRk3TZNldsXnj/e4Dpyh1NXFSgUg==}
-    peerDependencies:
-      typescript: '>= 6.0.0'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
 
   debug@4.4.3:
     resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}
@@ -2995,6 +2990,10 @@ snapshots:
       mitt: 3.0.1
       zod: 4.6.7
 
+  class-variance-authority@0.7.1:
+    dependencies:
+      clsx: 2.1.1
+
   cliui@9.0.1:
     dependencies:
       string-width: 7.2.0
@@ -3016,12 +3015,6 @@ snapshots:
   csp_evaluator@1.1.8: {}
 
   csstype@3.2.3: {}
-
-  cva@1.0.0-beta.12(typescript@7.0.2):
-    dependencies:
-      clsx: 2.1.1
-    optionalDependencies:
-      typescript: 7.0.2
 
   debug@4.4.3(supports-color@10.2.2):
     dependencies:

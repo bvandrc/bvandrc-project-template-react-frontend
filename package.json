@@ -47,8 +47,8 @@
   },
   "dependencies": {
     "@bvandrc/react-toolkit": "^2",
+    "class-variance-authority": "^0.7",
     "clsx": "^2",
-    "cva": "^1.0.0-beta",
     "es-toolkit": "^1",
     "react": "^19",
     "react-dom": "^19",

@@ -19,5 +19,8 @@ export default defineConfig({
     root: '.',
     include: ['./src/**/*.{test,spec}.*'],
     exclude: ['**/node_modules/**', '**/dist/**', '**/playwright/**'],
+    // The template ships no unit tests, but keeps the suite wired for the
+    // projects started from it.
+    passWithNoTests: true,
   },
 })
