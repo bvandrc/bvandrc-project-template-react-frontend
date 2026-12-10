@@ -53,9 +53,9 @@ src/
     __tests__/    Unit tests, beside the modules they cover (in every src/ folder)
   constants/      Shared enums and constants
   hooks/          camelCase files, e.g. useSettings.ts (check @bvandrc/react-toolkit first)
+  lib/            Non-React helpers, e.g. utils/ (cn, pluralize)
   styles/         Tailwind entrypoint and theme tokens
   types/          Shared types
-  utils/          Shared helpers
 playwright/
   e2e/            e2e tests
   a11y/           axe accessibility tests
